@@ -50,4 +50,4 @@ Because evry servo is not perfectly aligned from the factory you can adjust the 
 
 Try to change a value at a time and see the result by + or - 10 and see the result.
 You can use this charts to know with value correspond to with servo on the board.
-
+![numbering schematics](https://github.com/Redblockmasteur/AdiClock/blob/main/img/mumbering%20schematics.png)
