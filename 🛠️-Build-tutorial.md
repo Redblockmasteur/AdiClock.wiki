@@ -36,4 +36,4 @@ In this section you will find all the necessary information to build your very o
 * Automated vinyl cutter / sticker maker
 
 # 🏗 Assembly
-## 1. Prepare all the part according to the chart
+## 1. Print or build the segments and holders according to segment.slt or segment.pdf
