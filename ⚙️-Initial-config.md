@@ -1,4 +1,4 @@
-# How to configure your AdiClock 🧰
+# ⚙️ How to configure your AdiClock
 
 ## 📡 WiFi connection
 First, you want to edit the following lines of code. Don't panic its really not that complicated
