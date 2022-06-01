@@ -1,7 +1,7 @@
 # 📜 Welcome to the AdiClock build tutorial
 In this section you will find all the necessary information to build your very own Adiclock!
 
-## 🧱 First here is a table of the material needed
+## 🧱 Table of material
     +----+---------------+----------+----------------------------------------------------------+
     | n° |     Name      | Quantity |                           Note                           |
     +----+---------------+----------+----------------------------------------------------------+
@@ -24,8 +24,8 @@ In this section you will find all the necessary information to build your very o
 * Philips head screwdrivers
 * Soldering iron + soldering essentials
 * Black paint or black spray paint can
-* yellow vinyl
-* utility knife
+* Yellow vinyl
+* Utility knife
 * Wire cutters
 * Wire Stripers
 * Wood saw
