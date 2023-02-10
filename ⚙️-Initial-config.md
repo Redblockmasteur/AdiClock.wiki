@@ -5,10 +5,11 @@ First, you want to edit the following lines of code. Don't panic its really not 
 Open the code (the .ino file) and go to line 38.
 You should see something like this:
 
-    // Wifi Setup
-    const char* ssid = "XXX";
-    const char* password = "YYY";
-
+``` c++
+// Wifi Setup
+const char* ssid = "XXX";
+const char* password = "YYY";
+```
 
 Then replace XXX with the name of the wifi you want to connect to and YYY with the wifi password
 
